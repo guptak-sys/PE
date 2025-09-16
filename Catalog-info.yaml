@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: guptak-service
+  description: demo service
+  annotations:
+    github.com/project-slug: guptak-sys/PE
+spec:
+  type: service
+  owner: team-a
+  lifecycle: experimental
